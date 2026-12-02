@@ -6,13 +6,14 @@ The production site remains at [prairiecycleclub.org](https://prairiecycleclub.o
 
 ## Project status
 
-Phases 0 and 1 are complete. The president directs the work and decides when the proposal is ready to share. Phase 2 will use the audit findings to propose a revised sitemap, navigation, visual direction and copywriting instructions. Website implementation follows the president’s review of the project documentation and development plan. Production changes require explicit authorization.
+Phases 0 through 2 are complete. The president directs the work and decides when the proposal is ready to share. Phase 3 starts with choosing a reproducible Jekyll development environment. Website implementation follows the president’s review of the project documentation and development plan. Production changes require explicit authorization.
 
 ## Project documents
 
 * [Requirements](REQUIREMENTS.md) describes the proposed capabilities and design constraints.
 * [Development plan](DEVELOPMENT_PLAN.md) maps the proposed phases, risks and open decisions.
 * [Existing website audit](WEBSITE_AUDIT.md) records the Phase 1 inventory, membership workflow and recommendations.
+* [Sitemap](SITEMAP.md), [visual direction](VISUAL_DIRECTION.md) and [copywriting guide](COPYWRITING_GUIDE.md) record the Phase 2 decisions.
 * [Shared project instructions](AGENTS.md) guide contributors and AI coding assistants.
 * [Claude Code instructions](CLAUDE.md) import the shared instructions.
 

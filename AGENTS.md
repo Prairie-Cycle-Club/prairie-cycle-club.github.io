@@ -56,6 +56,9 @@ https://prairiecycleclub.org/
 
 ## Content and editorial standards
 
+See the [PCC website copywriting guide](COPYWRITING_GUIDE.md)
+for page-specific examples and conventions.
+
 - Write in a friendly, concise and informative style.
 - Reflect the character of a local volunteer cycling club.
 - Avoid exaggerated promotional or marketing language.
@@ -72,6 +75,10 @@ https://prairiecycleclub.org/
   references for consistency, update them when the change
   is verified, and flag unresolved discrepancies.
 - Do not invent dates, prices, policies or ride details.
+- When updating Club Events, list upcoming events soonest
+  first. Move completed listings to the Past Events
+  section below, with the most recent first. If an event's
+  status is unclear, verify it before moving the listing.
 - Flag conflicting or outdated information for review.
 - Preserve approved official documents and policies.
 - Do not alter club policies without authorization.

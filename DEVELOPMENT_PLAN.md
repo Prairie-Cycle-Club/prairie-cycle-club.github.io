@@ -22,13 +22,15 @@ Use the inventory to recommend which pages to keep, combine, move, rewrite or om
 
 ## Phase 2 · Visual design and information architecture
 
+**Status:** Complete
+
 Use the audit findings to propose a revised sitemap and navigation based on what prospective and current members need to find and do. Develop design alternatives, select typography and colors, and define reusable page layouts.
 
 Draft PCC copywriting instructions for human editors, Codex and Claude Code. Build on the editorial standards in [AGENTS.md](AGENTS.md) and cover audience, tone, terminology, page structure and how to handle unverified information.
 
 Use [W3C Tips for Writing Accessible Content](https://www.w3.org/WAI/tips/writing/) as a reference. Include PCC examples of descriptive link text, such as “View the Saturday ride schedule,” and choose a consistent format for ride dates and start times.
 
-**Deliverable:** Proposed sitemap and navigation, visual design direction and copywriting instructions.
+**Deliverables:** [Sitemap and navigation](SITEMAP.md), [visual direction and prototype review](VISUAL_DIRECTION.md) informed by the [current visual baseline](VISUAL_BASELINE.md), and the [PCC website copywriting guide](COPYWRITING_GUIDE.md).
 
 ## Phase 3 · Technical foundation
 
@@ -70,7 +72,7 @@ If PCC separately decides to adopt the proposal and the board authorizes product
 | --- | --- |
 | Repository and deployment access could depend on one volunteer. Confirm PCC-controlled ownership, administrative access and handoff responsibilities if the club adopts the proposal. | Before any production migration. |
 | The full content inventory, approved sources and asset permissions are unknown. Identify content owners, rights and critical URLs. | Phase 1, with any outstanding permissions resolved before publication. |
-| The president will choose navigation, visual direction and reusable layouts for the demonstration. | Phase 2. |
+| The sitemap, navigation and visual direction are settled. Build and verify the reusable layouts against the Phase 2 prototypes. | Phase 3. |
 | The repository has no declared build environment, dependency setup or verification commands. Choose a reproducible Jekyll environment and documented validation commands. | Decide on the approach before Phase 3 setup. |
 | Provider fees, donation prompts, reporting and renewal workflows could affect cost or volunteer workload. Compare candidates and validate the officer workflows against the current process. | Phase 5, with officer input if requested. |
 | Cost and maintenance improvements lack a baseline. Confirm current expenses and routine maintenance effort, then compare them with the demonstration and proposed services. | Establish the baseline during the audit and review the comparison in Phase 6. |
