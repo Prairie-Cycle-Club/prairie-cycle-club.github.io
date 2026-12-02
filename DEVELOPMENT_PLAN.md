@@ -12,11 +12,13 @@ Establish project instructions, requirements and the development plan for the pr
 
 ## Phase 1 · Existing website audit
 
+**Status:** Complete
+
 Inventory public URLs, pages, navigation, documents, photographs, forms and external integrations. Map the existing membership workflow using available information, from joining or renewing through waiver handling, payment and administrative reporting. Flag inconsistencies, outdated information and items that need verification or publication permission.
 
 Use the inventory to recommend which pages to keep, combine, move, rewrite or omit. Note important information that is missing or hard to find.
 
-**Deliverable:** Content inventory and recommendations for existing and missing content.
+**Deliverable:** [Existing website audit](WEBSITE_AUDIT.md), including the content inventory and recommendations.
 
 ## Phase 2 · Visual design and information architecture
 

@@ -6,12 +6,13 @@ The production site remains at [prairiecycleclub.org](https://prairiecycleclub.o
 
 ## Project status
 
-Phase 0 is complete. The president directs the work and decides when the proposal is ready to share. The next phase is an audit of the existing website and membership workflow. Website implementation follows the president’s review of the project documentation and development plan. Production changes require explicit authorization.
+Phases 0 and 1 are complete. The president directs the work and decides when the proposal is ready to share. Phase 2 will use the audit findings to propose a revised sitemap, navigation, visual direction and copywriting instructions. Website implementation follows the president’s review of the project documentation and development plan. Production changes require explicit authorization.
 
 ## Project documents
 
 * [Requirements](REQUIREMENTS.md) describes the proposed capabilities and design constraints.
 * [Development plan](DEVELOPMENT_PLAN.md) maps the proposed phases, risks and open decisions.
+* [Existing website audit](WEBSITE_AUDIT.md) records the Phase 1 inventory, membership workflow and recommendations.
 * [Shared project instructions](AGENTS.md) guide contributors and AI coding assistants.
 * [Claude Code instructions](CLAUDE.md) import the shared instructions.
 
