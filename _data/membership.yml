@@ -1,10 +1,10 @@
 dues:
-  - name: Reduced-Rate Individual
-    price: $15
-    description: A lower rate to make it easier to join or renew.
   - name: Standard Individual
     price: $30
     description: An annual membership for one person.
   - name: Household
     price: $45
     description: An annual membership for multiple people who live at the same residence.
+  - name: Reduced-Rate Individual
+    price: $15
+    description: A lower rate to make it easier to join or renew.

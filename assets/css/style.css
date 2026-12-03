@@ -131,6 +131,16 @@ p { margin: 0 0 .9rem; }
 .cards > .panel { padding: 1rem; }
 .cards h2 { font-size: 1.15rem; }
 
+.board-card {
+  display: grid;
+  grid-template-columns: 4.5rem minmax(0, 1fr);
+  align-items: center;
+  gap: .85rem;
+}
+
+.board-card img { width: 100%; height: auto; }
+.board-card p { margin-bottom: 0; }
+
 .card-fields, .event-facts {
   display: grid;
   gap: .35rem 1rem;
@@ -142,6 +152,7 @@ dt { color: var(--muted); font-size: .875rem; font-weight: 700; }
 dd { margin: 0; }
 .home-rides { margin-top: 2rem; }
 .feature-grid { display: grid; gap: 1rem; }
+.feature-grid > .featured-ride { grid-column: 1 / -1; }
 
 .home-photo {
   max-width: 42rem;

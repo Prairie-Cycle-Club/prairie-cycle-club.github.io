@@ -1,7 +1,7 @@
 ---
 layout: default
 title: Club Events
-intro: Find invitational rides, club meetings, and social gatherings. Check each event’s details for participation requirements.
+intro: Find invitational rides, club meetings, and social gatherings.
 ---
 ## Upcoming Events
 

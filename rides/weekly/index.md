@@ -2,9 +2,6 @@
 layout: with-sidebar
 title: Weekly Rides
 intro: Find a ride by day, pace, or distance.
-action:
-  title: Check ride updates
-  url: https://groups.google.com/group/prairie-cycle-club
 content_note: The usual season runs April 15 through Labor Day. Individual rides may follow a different schedule. The listings below are from 2026.
 sidebar:
   title: Before you ride

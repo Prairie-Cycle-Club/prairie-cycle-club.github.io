@@ -15,10 +15,12 @@ PCC is a member club of the League of American Bicyclists.
 
 <ul class="cards feature-grid" role="list">
   {% for member in site.data.board.members %}
-  <li class="panel">
+  <li class="panel board-card">
     <img src="{{ member.photo | prepend: '/assets/images/board/' | relative_url }}" width="112" height="146" alt="" loading="lazy">
-    <h3>{{ member.name | escape }}</h3>
-    <p>{{ member.role | escape }}</p>
+    <div>
+      <h3>{{ member.name | escape }}</h3>
+      <p>{{ member.role | escape }}</p>
+    </div>
   </li>
   {% endfor %}
 </ul>

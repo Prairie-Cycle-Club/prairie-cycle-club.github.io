@@ -21,15 +21,15 @@ action:
       <p>See what’s coming up, including invitational rides, club meetings, and social gatherings.</p>
       <p><a href="{{ '/rides/events/' | relative_url }}">See Club Events</a></p>
     </article>
+    <article class="panel featured-ride">
+      <h3>Fall Metric Century</h3>
+      <p><time datetime="2026-10-03">Saturday, October 3, 2026</time> · Mahomet, Illinois</p>
+      <p>Choose from three routes on this PCC invitational ride, from a led 10-mile beginner ride to a full metric century.</p>
+      <p><a href="{{ '/rides/events/metric-century/' | relative_url }}">See Fall Metric Century details</a></p>
+    </article>
   </div>
 </section>
 
 <div class="home-photo">
   <img src="{{ '/assets/images/home-group.jpg' | relative_url }}" alt="PCC cyclists gathered with their bikes before a ride" width="1200" height="935">
 </div>
-
-<section class="home-rides prose" aria-labelledby="invitation">
-  <h2 id="invitation">Fall Metric Century</h2>
-  <p>Explore the routes and rider support from the 2026 Fall Metric Century.</p>
-  <p><a href="{{ '/rides/events/metric-century/' | relative_url }}">View the 2026 Metric Century</a></p>
-</section>
