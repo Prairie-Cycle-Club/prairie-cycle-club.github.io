@@ -46,7 +46,7 @@ Use [MDN’s guide to semantic HTML](https://developer.mozilla.org/en-US/docs/Le
 
 ## Phase 4 · Content migration
 
-**Status:** Content migration complete locally. The demonstration includes the published 2026 weekly ride schedule and event archive, the January 2027 annual meeting, the About and ride resource pages, and the revised membership information and mail-in form. Online registration and donations use placeholder pages pending Phase 5.
+**Status:** Content migration complete locally. The demonstration includes the published 2026 weekly ride schedule and event archive, the January 2027 annual meeting, the About and ride resource pages, and the revised membership information and mail-in form.
 
 Populate the demonstration using the proposed site organization. Apply the copywriting instructions to new and revised pages, migrate authorized photographs and organize official documents. Preserve the approved wording of official documents and policies.
 
@@ -55,6 +55,8 @@ At the first authorized push to the PCC repository, verify that GitHub Actions s
 **Deliverable:** Complete demonstration website.
 
 ## Phase 5 · Membership integration
+
+**Status:** In progress. The membership and donations pages link to Zeffy forms for evaluation.
 
 Compare Zeffy and alternatives. Explore registration, payments and reporting using test arrangements if available. Review the privacy policy’s payment references once the service is selected. The president may seek input from the Treasurer or Membership Director.
 

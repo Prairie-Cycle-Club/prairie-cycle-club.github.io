@@ -19,7 +19,7 @@ All membership options provide the same membership privileges.
   {% endfor %}
 </dl>
 
-<p id="join"><a class="primary" href="{{ '/membership/registration/#online' | relative_url }}">Join or Renew Online</a></p>
+<p id="join"><a class="primary" href="https://www.zeffy.com/en-US/ticketing/prairie-cycle-club-membership">Join or Renew Online</a></p>
 
 Prefer to mail a check?<br>
 [Download the Mail-In Membership Form (PDF)]({{ '/assets/documents/pcc-membership-mail-in-form.pdf' | relative_url }})

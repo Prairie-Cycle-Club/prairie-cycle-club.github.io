@@ -5,9 +5,9 @@ intro: Support Prairie Cycle Club and local cycling in Central Illinois.
 ---
 <div class="prose" markdown="1">
 
-## Make a donation
+<p><a class="primary" href="https://www.zeffy.com/en-US/donation-form/support-prairie-cycle-club">Make a donation</a></p>
 
-Online donations will be available here once PCC sets up its donation service. For questions about donating, [email the PCC board](mailto:pccboard@prairiecycleclub.org).
+For questions about donating, [email the PCC board](mailto:pccboard@prairiecycleclub.org).
 
 ## What your donation supports
 
