@@ -34,17 +34,21 @@ Use [W3C Tips for Writing Accessible Content](https://www.w3.org/WAI/tips/writin
 
 ## Phase 3 · Technical foundation
 
-Configure Jekyll, shared templates, structured data, local preview, automated validation and the GitHub Pages deployment workflow. Agree on the development environment before adding its configuration.
+**Status:** Local foundation complete. The site builds and validates in the devcontainer at the root and under a repository subpath. The GitHub Actions workflow still needs its first run in the PCC repository.
+
+Configure Jekyll, shared templates, structured data, local preview, automated validation and the GitHub Pages deployment workflow. Use a checked-in devcontainer with local Docker for project development. Document how to start the container and run the build, preview and validation inside it.
 
 Choose and document HTML and CSS conventions based on established web development practices. Apply them to the shared templates and stylesheets.
 
 Use [MDN’s guide to semantic HTML](https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Accessibility/HTML) for element choices in authorized template work, such as using links for navigation and buttons for actions. Draw on the [Google HTML/CSS Style Guide](https://google.github.io/styleguide/htmlcssguide.html) for conventions such as consistent indentation, descriptive CSS class names and keeping presentation in stylesheets.
 
-**Deliverable:** Working website framework.
+**Deliverable:** Working local website framework, with a GitHub Actions workflow for validation and manual Pages publishing.
 
 ## Phase 4 · Content migration
 
 Populate the demonstration using the proposed site organization. Apply the copywriting instructions to new and revised pages, migrate authorized photographs and organize official documents. Preserve the approved wording of official documents and policies.
+
+At the first authorized push to the PCC repository, verify that GitHub Actions starts the devcontainer, installs the locked dependencies and passes the site checks. Resolve any runner differences before relying on those checks for content changes.
 
 **Deliverable:** Complete demonstration website.
 
@@ -55,6 +59,10 @@ Compare Zeffy and alternatives. Explore registration, payments and reporting usi
 **Deliverable:** Membership options and findings for the proposal.
 
 ## Phase 6 · Demonstration to the webmaster and board
+
+Before sharing a hosted demonstration, configure GitHub Pages in the PCC repository, run the manual publish step with the president’s authorization, and verify navigation and assets at the actual demonstration URL.
+
+Treat GitHub Codespaces as a separate webmaster handoff task. Learn the browser workflow and test editing, previewing, committing and pushing on a branch within the available personal free allowance before recommending it for ongoing edits.
 
 Present the proposal and demonstrate how a volunteer can edit a page or shared data, preview the change and run validation with Claude Code or Codex. Invite feedback at the president’s discretion.
 
@@ -72,8 +80,8 @@ If PCC separately decides to adopt the proposal and the board authorizes product
 | --- | --- |
 | Repository and deployment access could depend on one volunteer. Confirm PCC-controlled ownership, administrative access and handoff responsibilities if the club adopts the proposal. | Before any production migration. |
 | The full content inventory, approved sources and asset permissions are unknown. Identify content owners, rights and critical URLs. | Phase 1, with any outstanding permissions resolved before publication. |
-| The sitemap, navigation and visual direction are settled. Build and verify the reusable layouts against the Phase 2 prototypes. | Phase 3. |
-| The repository has no declared build environment, dependency setup or verification commands. Choose a reproducible Jekyll environment and documented validation commands. | Decide on the approach before Phase 3 setup. |
+| The reviewed Home, Membership, Weekly Rides and Metric Century drafts are in Jekyll. Complete the remaining pages and verify current content before sharing. | Phase 4. |
+| The workflow has been checked locally. The PCC repository still needs an Actions validation run and a separate authorized Pages deployment check. | Phase 4 for validation, before sharing the hosted demo for deployment. |
 | Provider fees, donation prompts, reporting and renewal workflows could affect cost or volunteer workload. Compare candidates and validate the officer workflows against the current process. | Phase 5, with officer input if requested. |
 | Cost and maintenance improvements lack a baseline. Confirm current expenses and routine maintenance effort, then compare them with the demonstration and proposed services. | Establish the baseline during the audit and review the comparison in Phase 6. |
 | A domain or hosting cutover could disrupt URLs or dependent services. Confirm account access, renewal timing, service dependencies, archive ownership and rollback steps. | Before board approval of Phase 7. |

@@ -1,0 +1,18 @@
+title: Prairie Cycle Club Draft
+description: A demonstration website for Prairie Cycle Club.
+lang: en
+exclude:
+  - AGENTS.md
+  - CLAUDE.md
+  - COPYWRITING_GUIDE.md
+  - DEVELOPMENT_PLAN.md
+  - Gemfile
+  - Gemfile.lock
+  - README.md
+  - REQUIREMENTS.md
+  - SITEMAP.md
+  - VISUAL_BASELINE.md
+  - VISUAL_DIRECTION.md
+  - WEBSITE_AUDIT.md
+  - script
+  - vendor

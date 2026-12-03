@@ -1,0 +1,61 @@
+name: Check and publish website
+
+on:
+  pull_request:
+  push:
+  workflow_dispatch:
+    inputs:
+      publish:
+        description: Publish the demonstration to GitHub Pages
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pages: read
+    steps:
+      - uses: actions/checkout@v6
+      - name: Start the devcontainer
+        run: npx --yes --package=@devcontainers/cli@0.91.0 devcontainer up --workspace-folder "$GITHUB_WORKSPACE"
+      - name: Install and validate
+        run: |
+          npx --yes --package=@devcontainers/cli@0.91.0 devcontainer exec --workspace-folder "$GITHUB_WORKSPACE" sh -ec '
+            bundle config set --local path vendor/bundle
+            BUNDLE_FROZEN=true bundle install
+            bundle exec ruby script/check_site.rb
+          '
+      - name: Read Pages configuration
+        if: github.event_name == 'workflow_dispatch' && inputs.publish && github.ref == 'refs/heads/main'
+        id: pages
+        uses: actions/configure-pages@v5
+      - name: Build the Pages artifact
+        if: steps.pages.outcome == 'success'
+        env:
+          PAGES_BASE_PATH: ${{ steps.pages.outputs.base_path }}
+        run: |
+          npx --yes --package=@devcontainers/cli@0.91.0 devcontainer exec --workspace-folder "$GITHUB_WORKSPACE" \
+            bundle exec jekyll build --baseurl "$PAGES_BASE_PATH" --strict_front_matter
+      - name: Upload the Pages artifact
+        if: steps.pages.outcome == 'success'
+        uses: actions/upload-pages-artifact@v4
+
+  deploy:
+    if: github.event_name == 'workflow_dispatch' && inputs.publish && github.ref == 'refs/heads/main'
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

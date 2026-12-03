@@ -1,0 +1,22 @@
+---
+layout: default
+---
+<div class="layout-with-sidebar">
+  <div class="prose">
+    {{ content }}
+  </div>
+  <aside class="panel" aria-labelledby="sidebar-heading">
+    <h2 id="sidebar-heading">{{ page.sidebar.title | escape }}</h2>
+    {{ page.sidebar.copy | markdownify }}
+    {% if page.sidebar.action %}
+    <p><a class="primary" href="{{ page.sidebar.action.url | relative_url }}">{{ page.sidebar.action.title | escape }}</a></p>
+    {% endif %}
+    {% if page.sidebar.links %}
+    <ul>
+      {% for link in page.sidebar.links %}
+      <li><a href="{{ link.url | relative_url }}">{{ link.title | escape }}</a></li>
+      {% endfor %}
+    </ul>
+    {% endif %}
+  </aside>
+</div>

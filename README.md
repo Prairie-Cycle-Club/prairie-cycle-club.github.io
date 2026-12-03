@@ -6,7 +6,7 @@ The production site remains at [prairiecycleclub.org](https://prairiecycleclub.o
 
 ## Project status
 
-Phases 0 through 2 are complete. The president directs the work and decides when the proposal is ready to share. Phase 3 starts with choosing a reproducible Jekyll development environment. Website implementation follows the president’s review of the project documentation and development plan. Production changes require explicit authorization.
+The Phase 3 local Jekyll foundation is complete. Home, Membership, Weekly Rides and the sample Metric Century page incorporate the Phase 2 drafts. Phase 4 completes the remaining content. The president directs the work and decides when the proposal is ready to share.
 
 ## Project documents
 
@@ -21,4 +21,29 @@ Phases 0 through 2 are complete. The president directs the work and decides when
 
 Use GitHub Pages with Jekyll, Liquid templates, Markdown pages and YAML data. Keep membership registration, waivers and payments with an external service. Maintainers should be able to edit and validate the site with ordinary repository tools, with optional help from Codex or Claude Code.
 
-The repository currently contains project documentation. Local preview, dependency setup and validation commands are planned for the technical foundation phase.
+## Local development
+
+Start Docker Desktop and install the Dev Container CLI with `brew install devcontainer` if needed. From the repository root, run:
+
+```sh
+devcontainer up --workspace-folder "$PWD"
+devcontainer exec --workspace-folder "$PWD" bundle config set --local path vendor/bundle
+devcontainer exec --workspace-folder "$PWD" env BUNDLE_FROZEN=true bundle install
+devcontainer exec --workspace-folder "$PWD" bundle exec jekyll serve --host 0.0.0.0 --strict_front_matter
+```
+
+Open the [local preview](http://127.0.0.1:4000/) in Safari. Press Control-C to stop the preview server. Use Docker Desktop to stop the container when finished. The [devcontainer configuration](.devcontainer/devcontainer.json) pins the Ruby image by digest and publishes port 4000 on the host loopback address. If port 4000 is in use, stop the process or container using it before starting this one.
+
+Run the local validation configured in the GitHub Actions workflow:
+
+```sh
+devcontainer exec --workspace-folder "$PWD" bundle exec ruby script/check_site.rb
+```
+
+The check builds the site at the root and at a representative repository path. It verifies local links, assets, fragment targets and basic page structure.
+
+The [GitHub Actions workflow](.github/workflows/pages.yml) is set up to validate pushes and pull requests. Its first run on GitHub is pending the first authorized push to the PCC repository. Publishing is a separate step. It requires GitHub Pages to be configured for GitHub Actions and an authorized manual run on `main` with **Publish the demonstration to GitHub Pages** selected. The [development plan](DEVELOPMENT_PLAN.md) tracks both checks and the separate Codespaces handoff.
+
+## Editing the foundation
+
+Use Markdown for page copy, YAML for shared navigation and structured ride listings, Liquid layouts for repeated page structure, and the shared stylesheet for presentation. Use semantic HTML where components need markup, descriptive class names, and two-space indentation in HTML and YAML. Use Jekyll’s `relative_url` filter for site paths so links work under a repository URL. The sample rides and event illustrate the layouts and do not serve as the current PCC schedule.

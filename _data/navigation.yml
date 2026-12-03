@@ -1,0 +1,16 @@
+primary:
+  - title: Membership
+    url: /membership/
+  - title: Rides
+    url: /rides/
+  - title: About PCC
+    url: /about/
+footer:
+  - title: Contact
+    url: /about/#connect
+  - title: Inclusion
+    url: https://prairiecycleclub.org/inclusion/
+  - title: Privacy
+    url: https://prairiecycleclub.org/privacy-policy/
+  - title: Donations
+    url: https://prairiecycleclub.org/pcc-donations/

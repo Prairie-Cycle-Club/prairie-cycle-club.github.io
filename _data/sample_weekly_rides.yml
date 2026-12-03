@@ -1,0 +1,36 @@
+- name: Monday Mahomet Ride
+  time: Varies with daylight
+  meeting_point: Varies. Check the weekly announcement.
+  pace: 12–15 mph
+  distance: 20–35 miles
+  description: Social ride on curving, hilly roads. Check the weekly announcement for the meeting point and city. Starting locations have included Mahomet and White Heath.
+- name: Tuesday Morning Ride
+  time: Morning. Check announcements.
+  meeting_point: Porter Park, Champaign
+  pace: 10–12 mph
+  distance: 20–25 miles
+  description: Show-and-go ride. Participants choose a destination together.
+- name: Wednesday Evening Ride
+  time: 6:15 p.m., April–August
+  meeting_point: El Toro at the Fields, Champaign
+  pace: 9–12 mph
+  distance: 12–14 miles
+  description: Pedal for Pleasure is a leisurely show-and-go ride suitable for beginners.
+- name: Thursday Evening Ride
+  time: 6 p.m.
+  meeting_point: Porter Park, Champaign
+  pace: 16–20 mph
+  distance: 20–35 miles
+  description: A brisk evening ride around Champaign.
+- name: Friday Biweekly Ride
+  time: Meet at 5:45 p.m., roll out at 6:05 p.m.
+  meeting_point: Kickapoo Rail Trail trailhead at Walmart, Urbana
+  pace: Choose your own
+  distance: Choose your own
+  description: Family-friendly out-and-back ride. The 2026 series ran through October.
+- name: Saturday Morning Ride
+  time: 9 a.m. in April and May, 8 a.m. June–August
+  meeting_point: Meadowbrook Park, Race Street lot, Urbana
+  pace: 10–13 mph
+  distance: Typically 20 miles
+  description: Social group ride. Children must be accompanied by an adult.

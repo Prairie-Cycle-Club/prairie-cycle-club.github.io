@@ -40,4 +40,4 @@ Choose a role based on what the content does. Heading levels follow the document
 
 Reviewed Home, Membership, Weekly Rides and a Metric Century sample event in standalone HTML drafts. The local reference copies are in the **PCC Phase 2 Drafts** Desktop folder, alongside their stylesheet and resized photo. The prototypes include sample or unpublished material. The final demonstration should use approved content and assets.
 
-In Phase 3, translate the shared styles and layouts into Jekyll, build out the agreed navigation, and check reflow at 320 CSS pixels, keyboard focus and contrast. Verify destination links and confirmed ride or membership details when preparing content for publication.
+The Jekyll preview now incorporates the shared styles and the four reviewed drafts. The foundation checks covered narrow-screen reflow, keyboard focus and navigation at the root and under a repository subpath. Use the [local development instructions](README.md#local-development) to preview the site. Continue checking contrast, destination links and confirmed ride or membership details as the remaining content is added.

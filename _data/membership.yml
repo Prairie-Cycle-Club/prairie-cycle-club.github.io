@@ -1,0 +1,11 @@
+year: 2027
+dues:
+  - name: Reduced Rate
+    price: $15
+    description: Available to anyone who prefers a lower-cost membership. No special qualifications or explanation are required.
+  - name: Individual
+    price: $30
+    description: Membership for one person.
+  - name: Household
+    price: $45
+    description: Membership for multiple individuals occupying the same residence.

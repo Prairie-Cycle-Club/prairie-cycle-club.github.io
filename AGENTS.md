@@ -127,6 +127,12 @@ private membership information in this repository.
 
 ## Development workflow
 
+- Use the checked-in devcontainer for local development.
+  Start it with `devcontainer up --workspace-folder "$PWD"`
+  from the repository root. Run project commands with
+  `devcontainer exec --workspace-folder "$PWD"` followed by
+  the command. See [local development](README.md#local-development).
+
 - Read REQUIREMENTS.md and DEVELOPMENT_PLAN.md before
   undertaking significant work.
 - Keep changes focused and understandable.
