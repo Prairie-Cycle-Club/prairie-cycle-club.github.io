@@ -21,7 +21,7 @@ Choose a role based on what the content does. Heading levels follow the document
 | Subsection heading | 2027 Annual Membership Dues under Join or renew | Use `h3` for a subsection within an `h2` section. |
 | Body copy | The paragraphs under What PCC Does | Use the shared reading size, line height and paragraph spacing. |
 | Supporting note | The usual weekly ride season | Use a smaller, readable paragraph near the content the note qualifies. |
-| Field label, value and optional description | Time and its value on a ride card. Reduced Rate, its price and its eligibility description on Membership. | Keep labels and values visibly paired. Use a consistent field order on ride cards. Align the price with the tier name and place its description below. |
+| Field label, value and optional description | Time and its value on a ride card. Reduced-Rate Individual, its price and its description on Membership. | Keep labels and values visibly paired. Use a consistent field order on ride cards. Align the price with the tier name and place its description below. |
 | Primary action | Join or Renew Online | Use the filled slate treatment for the main next step. Use a link to open a destination and a button to perform an action such as submitting a form. |
 | Inline link | “make a donation” or “PCC Google Group” | Use underlined rust text within prose so the link is recognizable by appearance and wording. |
 | Panel | Join or renew, Before you ride | Group related content on a shared surface with consistent border and padding. Use the standard headings, copy and links within the panel. |
@@ -29,7 +29,7 @@ Choose a role based on what the content does. Heading levels follow the document
 
 ## Final design reference
 
-* **Header and footer.** Put the PCC logo and club name together at the upper left and link them to Home. Use Membership, Rides and About PCC as the main navigation. Keep the footer compact with Contact, Inclusion, Privacy and Donations. Put the club summary and board information on About PCC. Link to the PCC Google Group from the weekly ride guidance where riders check for updates.
+* **Header and footer.** Put the PCC logo and club name together at the upper left and link them to Home. Use Membership, Weekly Rides, Club Events and About PCC as the main navigation. Keep the footer compact with Contact, Inclusion, Privacy and Donations. Put the club summary and board information on About PCC. Link to the PCC Google Group from the weekly ride guidance where riders check for updates.
 * **Palette.** Use warm off-white `#F7F5F0` for the page, white for the header and selected panels, slate `#263443` for text and filled primary actions, darker muted slate `#394651` for supporting copy, and rust `#963D16` for underlined links. Use light outlines for panels and cards.
 * **Typography and spacing.** Use a system sans-serif font. Start with 1rem text and a 1.6 line height, responsive page titles and a consistent heading scale. Keep a heading close to its first paragraph and give sections more room between them. Use compact top padding of about 20–32 CSS pixels. The heading and text establish the page opening.
 * **Home.** Give Membership, Weekly Rides and Club Events direct links. On desktop, place one PCC ride photo beside the intro and show the two ride cards at matching heights with their links aligned. On phones, stack the cards and place the photo after those links.

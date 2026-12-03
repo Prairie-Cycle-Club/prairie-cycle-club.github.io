@@ -1,26 +1,22 @@
 ---
 layout: with-sidebar
 title: Fall Metric Century
-intro: A PCC invitational ride with three route options, from a led beginner ride to a full metric century.
+intro: Choose from three routes on this PCC invitational ride, from a led beginner ride to a full metric century.
 sidebar:
   title: Taking part
   copy: |
-    PCC membership is required. There’s no separate ride registration or fee. Riders from outside the area are welcome to join PCC and take part.
+    PCC membership is required. There’s no separate ride registration or fee. Riders from outside the Champaign-Urbana area are welcome to join PCC and take part.
 
-    Join or renew online before you arrive. PCC accepts no cash or checks at check-in.
+    Join or renew online before ride day. Cash and checks aren’t accepted at check-in.
   action:
-    title: See PCC membership options
+    title: Membership options
     url: /membership/
   links:
     - title: Find a weekly ride
       url: /rides/weekly/
-    - title: See Club Events
-      url: /rides/events/
     - title: Email the ride organizer
       url: mailto:jim@thunderingbison.com
 ---
-<p class="note">Sample event based on the October 2026 ride.</p>
-
 <section class="panel" aria-labelledby="arrival">
   <h2 id="arrival">When and where</h2>
   <dl class="event-facts">
@@ -34,7 +30,7 @@ sidebar:
 
 <section aria-labelledby="routes">
   <h2 id="routes">Choose your route</h2>
-  <p>All routes use paved roads and bike paths. This is a social ride with no timing or competition. On the 40- and 62.5-mile routes, riders set their own pace and navigate independently. Informal groups may form along the way.</p>
+  <p>All routes use paved roads and bike paths. This is a social ride with no timing or competition. On the 40- and 62.5-mile routes, riders set their own pace and navigate independently. There’s no designated leader or planned regrouping on either route. Informal groups may form along the way.</p>
   <ul class="cards" role="list">
     <li class="panel">
       <h3>10-mile beginner group ride</h3>
@@ -70,7 +66,7 @@ sidebar:
   <h2 id="navigation">Ride with GPS</h2>
   <p>If you plan to use turn-by-turn navigation, set it up before ride day so you can go straight to check-in when you arrive.</p>
   <ol>
-    <li><a href="https://prairiecycleclub.org/pcc-ride-with-gps/">Set up a free Ride with GPS account and join the PCC group</a>. You can do this before becoming a PCC member.</li>
+    <li><a href="{{ '/rides/ride-with-gps/' | relative_url }}">Set up a free Ride with GPS account and join the PCC group</a>. You can do this before becoming a PCC member.</li>
     <li><a href="https://ridewithgps.com/collections/11255899">Open the Metric Century route collection</a> and find your route.</li>
     <li>Check that you can open your route on the phone or GPS device you plan to use.</li>
   </ol>
@@ -80,7 +76,7 @@ sidebar:
 <section aria-labelledby="support">
   <h2 id="support">Rest stop and SAG support</h2>
   <p>The staffed rest stop serves the 40- and 62.5-mile routes from <strong>8:45 a.m. to 1 p.m.</strong> It offers water, electrolyte drinks, snacks, and restrooms. Carry enough food and water to get between stops.</p>
-  <p>A SAG vehicle can take you and your bike back to the start if you need to stop riding. Pick up the phone number at check-in and call for a pickup. The service runs until <strong>1:30 p.m.</strong> and provides transportation only.</p>
+  <p>One SAG vehicle is based at the start and finish. It can take you and your bike back to the shelter if you need to stop riding. Pick up the phone number at check-in and call for a pickup. The service runs until <strong>1:30 p.m.</strong> and provides transportation only.</p>
 </section>
 
 <section aria-labelledby="prepare">
@@ -89,14 +85,14 @@ sidebar:
     <li>Choose a route that fits your experience and fitness, and review it ahead of time.</li>
     <li>Check that your bike is ready. Charge your phone, GPS device, and e-bike battery as applicable.</li>
     <li>Bring water, food, a phone, photo ID, and emergency contact information.</li>
-    <li>Helmets are recommended for PCC road rides. Follow traffic laws and review the <a href="https://prairiecycleclub.org/ride-rules/">PCC Ride Rules</a>.</li>
+    <li>Helmets are recommended for PCC road rides. Follow traffic laws and review the <a href="{{ '/rides/rules/' | relative_url }}">PCC Ride Rules</a>.</li>
   </ul>
   <p>Pedal-equipped e-bikes are welcome. An e-bike must fit a standard bike rack for SAG pickup. Charging is unavailable along the route.</p>
 </section>
 
 <section aria-labelledby="weather">
   <h2 id="weather">Weather and cancellation</h2>
-  <p>PCC cancels this ride if it rains. Check the <a href="https://groups.google.com/group/prairie-cycle-club">PCC Google Group</a> for weather updates and cancellation notices before leaving for the ride.</p>
+  <p>PCC cancels this ride if it rains. Before leaving, check the <a href="https://groups.google.com/group/prairie-cycle-club">PCC Google Group</a> for weather updates and cancellation notices.</p>
 </section>
 
 <section aria-labelledby="social">

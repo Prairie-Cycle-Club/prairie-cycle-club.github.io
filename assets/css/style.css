@@ -21,16 +21,15 @@ a:focus-visible { outline: 3px solid #a6471c; outline-offset: 4px; }
   background: white;
 }
 
-.site-header .wrap,
-.site-footer .wrap {
+.site-header .wrap {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
   justify-content: space-between;
   gap: .35rem 1rem;
+  padding-block: .9rem;
 }
 
-.site-header .wrap { padding-block: .9rem; }
 .brand {
   display: inline-flex;
   align-items: center;

@@ -6,7 +6,7 @@ The production site remains at [prairiecycleclub.org](https://prairiecycleclub.o
 
 ## Project status
 
-The Phase 3 local Jekyll foundation is complete. Home, Membership, Weekly Rides and the sample Metric Century page incorporate the Phase 2 drafts. Phase 4 completes the remaining content. The president directs the work and decides when the proposal is ready to share.
+The local Jekyll demonstration includes the revised membership information and mail-in form, the published 2026 weekly ride schedule and event archive, the January 2027 annual meeting, and the About and ride resource pages. Online membership registration and donations use placeholder pages pending Phase 5. The president directs the work and decides when the proposal is ready to share.
 
 ## Project documents
 
@@ -46,4 +46,4 @@ The [GitHub Actions workflow](.github/workflows/pages.yml) is set up to validate
 
 ## Editing the foundation
 
-Use Markdown for page copy, YAML for shared navigation and structured ride listings, Liquid layouts for repeated page structure, and the shared stylesheet for presentation. Use semantic HTML where components need markup, descriptive class names, and two-space indentation in HTML and YAML. Use Jekyll’s `relative_url` filter for site paths so links work under a repository URL. The sample rides and event illustrate the layouts and do not serve as the current PCC schedule.
+Use Markdown for page copy, YAML for shared navigation and structured ride listings, Liquid layouts for repeated page structure, and the shared stylesheet for presentation. Use semantic HTML where components need markup, descriptive class names, and two-space indentation in HTML and YAML. Use Jekyll’s `relative_url` filter for site paths so links work under a repository URL. The weekly listings are from the published 2026 schedule. Check the PCC Google Group for current ride announcements.

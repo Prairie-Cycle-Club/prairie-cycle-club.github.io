@@ -18,7 +18,7 @@ action:
     </article>
     <article class="panel">
       <h3>Club Events</h3>
-      <p>Join fellow PCC members for special rides and gatherings. Invitational rides such as the Metric Century offer planned routes and rider support.</p>
+      <p>See what’s coming up, including invitational rides, club meetings, and social gatherings.</p>
       <p><a href="{{ '/rides/events/' | relative_url }}">See Club Events</a></p>
     </article>
   </div>
@@ -30,6 +30,6 @@ action:
 
 <section class="home-rides prose" aria-labelledby="invitation">
   <h2 id="invitation">Fall Metric Century</h2>
-  <p>See how a PCC invitational ride works, from choosing a route to finding a weekly ride afterward.</p>
+  <p>Explore the routes and rider support from the 2026 Fall Metric Century.</p>
   <p><a href="{{ '/rides/events/metric-century/' | relative_url }}">View the 2026 Metric Century</a></p>
 </section>

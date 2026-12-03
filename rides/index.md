@@ -8,5 +8,6 @@ intro: Find a weekly ride or see what’s coming up at PCC.
 
 ## Ride resources
 
-- [Ride Rules](https://prairiecycleclub.org/ride-rules/)
-- [Ride with GPS](https://prairiecycleclub.org/pcc-ride-with-gps/)
+- [Ride Rules]({{ '/rides/rules/' | relative_url }})
+- [Ride with GPS]({{ '/rides/ride-with-gps/' | relative_url }})
+- [Organize a PCC Ride]({{ '/rides/organize/' | relative_url }})

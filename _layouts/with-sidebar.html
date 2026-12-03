@@ -1,6 +1,9 @@
 ---
 layout: default
 ---
+{% if page.content_note %}
+<p class="note">{{ page.content_note | escape }}</p>
+{% endif %}
 <div class="layout-with-sidebar">
   <div class="prose">
     {{ content }}

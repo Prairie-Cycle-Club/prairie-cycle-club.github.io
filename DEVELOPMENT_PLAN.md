@@ -46,6 +46,8 @@ Use [MDN’s guide to semantic HTML](https://developer.mozilla.org/en-US/docs/Le
 
 ## Phase 4 · Content migration
 
+**Status:** Content migration complete locally. The demonstration includes the published 2026 weekly ride schedule and event archive, the January 2027 annual meeting, the About and ride resource pages, and the revised membership information and mail-in form. Online registration and donations use placeholder pages pending Phase 5.
+
 Populate the demonstration using the proposed site organization. Apply the copywriting instructions to new and revised pages, migrate authorized photographs and organize official documents. Preserve the approved wording of official documents and policies.
 
 At the first authorized push to the PCC repository, verify that GitHub Actions starts the devcontainer, installs the locked dependencies and passes the site checks. Resolve any runner differences before relying on those checks for content changes.
@@ -54,7 +56,7 @@ At the first authorized push to the PCC repository, verify that GitHub Actions s
 
 ## Phase 5 · Membership integration
 
-Compare Zeffy and alternatives. Explore registration, payments and reporting using test arrangements if available. The president may seek input from the Treasurer or Membership Director.
+Compare Zeffy and alternatives. Explore registration, payments and reporting using test arrangements if available. Review the privacy policy’s payment references once the service is selected. The president may seek input from the Treasurer or Membership Director.
 
 **Deliverable:** Membership options and findings for the proposal.
 
@@ -80,8 +82,7 @@ If PCC separately decides to adopt the proposal and the board authorizes product
 | --- | --- |
 | Repository and deployment access could depend on one volunteer. Confirm PCC-controlled ownership, administrative access and handoff responsibilities if the club adopts the proposal. | Before any production migration. |
 | The full content inventory, approved sources and asset permissions are unknown. Identify content owners, rights and critical URLs. | Phase 1, with any outstanding permissions resolved before publication. |
-| The reviewed Home, Membership, Weekly Rides and Metric Century drafts are in Jekyll. Complete the remaining pages and verify current content before sharing. | Phase 4. |
-| The workflow has been checked locally. The PCC repository still needs an Actions validation run and a separate authorized Pages deployment check. | Phase 4 for validation, before sharing the hosted demo for deployment. |
+| The workflow has been checked locally. The PCC repository still needs an Actions validation run and a separate authorized Pages deployment check. | Validate on the first authorized push. Verify Pages before sharing the hosted demonstration. |
 | Provider fees, donation prompts, reporting and renewal workflows could affect cost or volunteer workload. Compare candidates and validate the officer workflows against the current process. | Phase 5, with officer input if requested. |
 | Cost and maintenance improvements lack a baseline. Confirm current expenses and routine maintenance effort, then compare them with the demonstration and proposed services. | Establish the baseline during the audit and review the comparison in Phase 6. |
 | A domain or hosting cutover could disrupt URLs or dependent services. Confirm account access, renewal timing, service dependencies, archive ownership and rollback steps. | Before board approval of Phase 7. |

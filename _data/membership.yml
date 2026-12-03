@@ -1,11 +1,10 @@
-year: 2027
 dues:
-  - name: Reduced Rate
+  - name: Reduced-Rate Individual
     price: $15
-    description: Available to anyone who prefers a lower-cost membership. No special qualifications or explanation are required.
-  - name: Individual
+    description: A lower rate to make it easier to join or renew.
+  - name: Standard Individual
     price: $30
-    description: Membership for one person.
+    description: An annual membership for one person.
   - name: Household
     price: $45
-    description: Membership for multiple individuals occupying the same residence.
+    description: An annual membership for multiple people who live at the same residence.

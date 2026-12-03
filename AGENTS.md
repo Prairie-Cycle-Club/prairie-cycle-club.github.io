@@ -136,6 +136,13 @@ private membership information in this repository.
 - Read REQUIREMENTS.md and DEVELOPMENT_PLAN.md before
   undertaking significant work.
 - Keep changes focused and understandable.
+- Keep page URLs stable when editing titles or moving
+  events to Past Events. For new pages, use short,
+  lowercase slugs with hyphens. Start the slug for a
+  dated event edition with its year, as in
+  `2027-annual-membership-meeting`. If a URL change is
+  necessary, update incoming links and preserve the old
+  address with a redirect if it has been published.
 - For routine content edits, work within the existing
   presentation and update the relevant Markdown or
   content data. Template and layout changes, including

@@ -2,10 +2,20 @@
 layout: with-sidebar
 title: Weekly Rides
 intro: Find a ride by day, pace, or distance.
+action:
+  title: Check ride updates
+  url: https://groups.google.com/group/prairie-cycle-club
+content_note: The usual season runs April 15 through Labor Day. Individual rides may follow a different schedule. The listings below are from 2026.
 sidebar:
   title: Before you ride
   copy: |
     Check the [PCC Google Group](https://groups.google.com/group/prairie-cycle-club) for start times, meeting-point changes, and cancellations. You can read posts on the web without subscribing.
+
+    ### Ride cancellations
+
+    Ride leaders may change the route or cancel a ride based on weather or riding conditions. Post changes in the PCC Google Group.
+
+    If you’re leading a ride and cancel less than two hours before it starts, go to the meeting point at the scheduled start time to tell anyone who missed the announcement.
 
     ### What to bring
 
@@ -15,22 +25,21 @@ sidebar:
 
     **Before leaving,** check your tires and brakes, confirm the meeting point and start time, and pick a ride that suits your pace and distance.
   links:
-    - title: Get Google Groups help
-      url: https://prairiecycleclub.org/membership/#email-list-help
+    - title: PCC Email List Help
+      url: /membership/email-list-help/
     - title: Ride Rules
-      url: https://prairiecycleclub.org/ride-rules/
+      url: /rides/rules/
     - title: Ride with GPS
-      url: https://prairiecycleclub.org/pcc-ride-with-gps/
+      url: /rides/ride-with-gps/
     - title: Club Events
       url: /rides/events/
     - title: Organize a PCC ride
-      url: https://prairiecycleclub.org/organize-a-pcc-ride/
+      url: /rides/organize/
+    - title: Area Cycling Resources
+      url: /rides/area-cycling-resources/
 ---
-<p class="note">The usual season runs April 15 through Labor Day. Individual rides may follow a different schedule.</p>
-<p class="note">These listings are examples. Check the <a href="https://prairiecycleclub.org/group-rides/">current PCC schedule</a> before heading out.</p>
-
 <ol class="cards" role="list">
-  {% for ride in site.data.sample_weekly_rides %}
+  {% for ride in site.data.weekly_rides %}
   <li class="panel">
     <h2>{{ ride.name | escape }}</h2>
     <dl class="card-fields">
