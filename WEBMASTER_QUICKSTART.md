@@ -17,6 +17,8 @@ Everything runs in your browser. You’ll use the same GitHub account for PCC ac
 
 3. **Preview and review.** If Copilot asks to start the preview or run a site check, review and approve that command. You can save approval for that specific command if offered. Open Copilot’s **Open preview** link in a regular browser tab and check the changed page. If you don’t get a link, use the globe icon next to **Website preview** in **Ports**. Ask for corrections if needed and continue when the checks pass.
 4. **Save to GitHub.** When Copilot asks and the preview looks right, say **“Ready to save.”** Copilot saves the reviewed edit to GitHub and lets you know when it’s ready for the next step.
-5. **Get the publishing link.** Say **“Ready to publish.”** Copilot checks the GitHub validation result and gives you the workflow link. Once the checks pass, the authorized publisher runs the workflow and checks the live page. Stop the Codespace from [Your codespaces](https://github.com/codespaces) when you’re finished.
+5. **Get the publishing link.** Say **“Ready to publish.”** Copilot checks the GitHub validation result and gives you the workflow link. Once the checks pass, the authorized publisher runs the workflow and checks the live page.
+
+When you’re finished, say **“I’m done.”** Copilot will link to [Your Codespaces](https://github.com/codespaces), where you can choose **⋯ → Stop codespace**.
 
 If your Codespace still opens the preview inside the editor or asks you to install the website tools, update it from `main`, then run **Codespaces: Rebuild Container** from the Command Palette once.
