@@ -13,13 +13,14 @@ We collect personal information that you voluntarily provide to us when you regi
 - Name
 - Email Address
 - Mailing Address
-- Payment Information (collected via PayPal for membership dues)
+
+An external payment service collects payment details when you pay membership dues or make a donation online.
 
 ## How We Use Your Information
 
 We use the information we collect to:
 
-- **Process Membership Dues:** We use PayPal to securely process membership dues and donations.
+- **Process Dues and Donations:** We use an external payment service to process online payments for membership dues and donations.
 - **Communicate with You:** We may use your email address to send you updates, newsletters, and other relevant information about our activities and events.
 - **Improve Our Services:** We analyze the information to improve our services and provide a better experience for our members.
 - **Comply with Legal Obligations:** We may use your information to comply with legal obligations, such as tax reporting.
@@ -34,7 +35,7 @@ You have the right to access, correct, or delete your personal information. If y
 
 ## Security Measures
 
-We take reasonable measures to protect your personal information from unauthorized access, use, or disclosure. This includes using secure payment processing systems like PayPal and implementing appropriate physical, electronic, and procedural safeguards.
+We take reasonable measures to protect your personal information from unauthorized access, use, or disclosure. This includes using secure payment processing and implementing appropriate physical, electronic, and procedural safeguards.
 
 ## Changes to This Policy
 

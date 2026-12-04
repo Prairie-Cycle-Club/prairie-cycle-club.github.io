@@ -4,7 +4,7 @@ These requirements describe what the PCC president wants the demonstration to il
 
 ## Objectives
 
-* Reduce recurring hosting expenses. Compare current and proposed annual costs, including domain renewal, hosting and any membership-service charges.
+* Reduce recurring hosting expenses. Compare current and proposed annual costs, including domain renewal, hosting and any membership-service charges, in Phase 7 before the production decision.
 * Improve visual and editorial consistency through shared layouts, navigation and content conventions.
 * Minimize volunteer workload for routine updates, membership administration and officer handoffs.
 * Enable volunteers to update pages and shared data, preview changes and run validation with assistance from either Codex or Claude Code. Keep these tasks usable without an AI subscription.
@@ -21,11 +21,9 @@ These requirements describe what the PCC president wants the demonstration to il
 
 ## Membership service
 
-Registration, waiver acceptance and payment processing take place independently of the public website. Consider Zeffy and alternatives, including Tally with Stripe. The Treasurer and Membership Director could provide input if the president seeks it.
+Registration, waiver acceptance and payment processing take place independently of the public website. The demonstration uses Zeffy. The president will make the case for PCC to adopt it and may seek input from the Treasurer or Membership Director.
 
 The selected service should support online payments and bank deposits, downloadable financial transaction records, waiver acceptance, multiple membership categories, individual and household memberships, optional donations, membership records and spreadsheet integration, and annual renewals.
-
-Compare the registration and renewal experience, waiver handling, payments, deposits, reports, costs and recurring volunteer work.
 
 ## Architecture and operating constraints
 

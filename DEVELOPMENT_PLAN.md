@@ -56,13 +56,17 @@ At the first authorized push to the PCC repository, verify that GitHub Actions s
 
 ## Phase 5 · Membership integration
 
-**Status:** In progress. The membership and donations pages link to Zeffy forms for evaluation.
+**Status:** Complete. The president selected Zeffy for the proposal. The website links to the Zeffy membership and donation forms, which the president refined to match the draft site.
 
-Compare Zeffy and alternatives. Explore registration, payments and reporting using test arrangements if available. Review the privacy policy’s payment references once the service is selected. The president may seek input from the Treasurer or Membership Director.
+A test membership went through successfully. The membership form records waiver acceptance through a checkbox, and the president found the exports adequate. The Treasurer has account access and gave positive initial feedback. The demo privacy policy describes online payments in provider-neutral terms.
 
-**Deliverable:** Membership options and findings for the proposal.
+The president will make the case for PCC to adopt Zeffy.
+
+**Deliverable:** Zeffy membership and donation forms linked from the demonstration, with initial test findings recorded for the proposal.
 
 ## Phase 6 · Demonstration to the webmaster and board
+
+**Status:** In progress. The demonstration has passed local validation. GitHub Actions validation in the PCC repository, a hosted preview, and the webmaster walkthrough are pending.
 
 Before sharing a hosted demonstration, configure GitHub Pages in the PCC repository, run the manual publish step with the president’s authorization, and verify navigation and assets at the actual demonstration URL.
 
@@ -72,7 +76,9 @@ Present the proposal and demonstrate how a volunteer can edit a page or shared d
 
 **Deliverable:** Proposal and maintenance demonstration.
 
-## Phase 7 · Production migration
+## Phase 7 · Website business case and production migration
+
+Prepare the business case for moving the website. Compare current and proposed annual costs, including hosting, domain renewal and any membership-service charges, and estimate the effect on routine volunteer workload. Present the comparison before PCC decides whether to move the production site.
 
 If PCC separately decides to adopt the proposal and the board authorizes production work, migrate the domain, verify existing URLs and dependent services, archive WordPress and discontinue InMotion hosting before renewal.
 
@@ -82,9 +88,5 @@ If PCC separately decides to adopt the proposal and the board authorizes product
 
 | Risk or decision | Resolve by |
 | --- | --- |
-| Repository and deployment access could depend on one volunteer. Confirm PCC-controlled ownership, administrative access and handoff responsibilities if the club adopts the proposal. | Before any production migration. |
-| The full content inventory, approved sources and asset permissions are unknown. Identify content owners, rights and critical URLs. | Phase 1, with any outstanding permissions resolved before publication. |
 | The workflow has been checked locally. The PCC repository still needs an Actions validation run and a separate authorized Pages deployment check. | Validate on the first authorized push. Verify Pages before sharing the hosted demonstration. |
-| Provider fees, donation prompts, reporting and renewal workflows could affect cost or volunteer workload. Compare candidates and validate the officer workflows against the current process. | Phase 5, with officer input if requested. |
-| Cost and maintenance improvements lack a baseline. Confirm current expenses and routine maintenance effort, then compare them with the demonstration and proposed services. | Establish the baseline during the audit and review the comparison in Phase 6. |
-| A domain or hosting cutover could disrupt URLs or dependent services. Confirm account access, renewal timing, service dependencies, archive ownership and rollback steps. | Before board approval of Phase 7. |
+| A domain or hosting cutover could disrupt URLs or dependent services. Confirm renewal timing, service dependencies and rollback steps. | Before the production cutover in Phase 7. |

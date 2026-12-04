@@ -99,8 +99,8 @@ An external membership service should support:
 - Membership records and spreadsheet integration.
 - Convenient annual membership renewals.
 
-Zeffy is a candidate under evaluation.
-Tally with Stripe is an alternative.
+Zeffy is the selected service for the demonstration
+and the proposed service for the club website.
 
 Do not implement custom payment processing or store
 private membership information in this repository.

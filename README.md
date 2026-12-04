@@ -6,7 +6,7 @@ The production site remains at [prairiecycleclub.org](https://prairiecycleclub.o
 
 ## Project status
 
-The local Jekyll demonstration includes the revised membership information and mail-in form, the published 2026 weekly ride schedule and event archive, the January 2027 annual meeting, and the About and ride resource pages. The membership and donations pages link to Zeffy forms for Phase 5 evaluation. The president directs the work and decides when the proposal is ready to share.
+The local Jekyll demonstration includes the revised membership information and mail-in form, the published 2026 weekly ride schedule and event archive, the January 2027 annual meeting, and the About and ride resource pages. Zeffy is the proposed membership and donation service, and the demonstration links to its forms. The president directs the work and decides when the proposal is ready to share.
 
 ## Project documents
 
