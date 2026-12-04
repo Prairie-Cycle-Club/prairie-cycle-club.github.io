@@ -7,7 +7,7 @@ These requirements describe what the PCC president wants the website to support.
 * Reduce recurring hosting expenses. Compare current and proposed annual costs, including domain renewal, hosting and any membership-service charges, in Phase 7 before the production decision.
 * Improve visual and editorial consistency through shared layouts, navigation and content conventions.
 * Minimize volunteer workload for routine updates, membership administration and officer handoffs.
-* Enable volunteers to update pages and shared data, preview changes and run validation with assistance from either Codex or Claude Code. Keep these tasks usable without an AI subscription.
+* Enable the webmaster to update pages and shared data, preview changes and run validation in a browser with GitHub Copilot in Codespaces. Keep these tasks usable with ordinary repository tools without an AI subscription.
 * Keep routine content edits within the existing presentation. Require explicit authorization for changes to templates or layout.
 * Help prospective and current members find reliable information about the club, rides and membership.
 

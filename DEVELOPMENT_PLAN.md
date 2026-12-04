@@ -66,15 +66,15 @@ The president will make the case for PCC to adopt Zeffy.
 
 ## Phase 6 · Webmaster and board review
 
-**Status:** In progress. The site has passed local validation. GitHub Actions validation in the PCC repository, a hosted preview, and the webmaster walkthrough are pending.
+**Status:** In progress. GitHub Actions validated and published the site, and the main navigation destinations and representative assets were checked at the hosted URL. The Codespaces rehearsal and webmaster and board walkthrough are pending.
 
-Before sharing the hosted preview, configure GitHub Pages in the PCC repository, run the manual publish step with the president’s authorization, and verify navigation and assets at the hosted URL.
+The intended webmaster workflow is AI-assisted editing in the browser using GitHub Codespaces with GitHub Copilot. The webmaster describes the change in plain language. Copilot edits the content and runs the checks. The webmaster reviews the rendered preview and saves the approved edit to GitHub. Routine content edits can go to `main`. Publishing remains a separate manual action with the president’s authorization.
 
-Treat GitHub Codespaces as a separate webmaster handoff task. Learn the browser workflow and test editing, previewing, committing and pushing on a branch within the available personal free allowance before recommending it for ongoing edits.
+Rehearse the [webmaster quickstart](WEBMASTER_QUICKSTART.md) with a real content edit. Verify that Copilot uses the repository instructions from a plain-language request, then check the preview, validation, and saving to GitHub. Check the Codespaces and Copilot usage allowances separately.
 
-Present the proposal and show how a volunteer can edit a page or shared data, preview the change and run validation with Claude Code or Codex. Invite feedback at the president’s discretion.
+Present the proposal and walk the webmaster and board through this editing workflow. Invite feedback at the president’s discretion.
 
-**Deliverable:** Proposal and maintenance walkthrough.
+**Deliverables:** Proposal, maintenance walkthrough, and [short webmaster quickstart](WEBMASTER_QUICKSTART.md).
 
 ## Phase 7 · Website business case and production migration
 
@@ -88,5 +88,4 @@ If PCC separately decides to adopt the proposal and the board authorizes product
 
 | Risk or decision | Resolve by |
 | --- | --- |
-| The workflow has been checked locally. The PCC repository still needs an Actions validation run and a separate authorized Pages deployment check. | Validate on the first authorized push. Verify Pages before sharing the hosted site. |
 | A domain or hosting cutover could disrupt URLs or dependent services. Confirm renewal timing, service dependencies and rollback steps. | Before the production cutover in Phase 7. |

@@ -14,6 +14,7 @@ exclude:
   - SITEMAP.md
   - VISUAL_BASELINE.md
   - VISUAL_DIRECTION.md
+  - WEBMASTER_QUICKSTART.md
   - WEBSITE_AUDIT.md
   - script
   - vendor

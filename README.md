@@ -19,7 +19,9 @@ The local Jekyll site includes the revised membership information and mail-in fo
 
 ## Proposed approach
 
-Use GitHub Pages with Jekyll, Liquid templates, Markdown pages and YAML data. Keep membership registration, waivers and payments with an external service. Maintainers should be able to edit and validate the site with ordinary repository tools, with optional help from Codex or Claude Code.
+Use GitHub Pages with Jekyll, Liquid templates, Markdown pages and YAML data. Keep membership registration, waivers and payments with an external service.
+
+The intended webmaster workflow uses GitHub Copilot in Codespaces to edit, preview and check the site in a browser. See [Getting started with AI website edits](WEBMASTER_QUICKSTART.md). Maintainers can also use ordinary repository tools, with optional help from Codex or Claude Code.
 
 ## Local development
 
