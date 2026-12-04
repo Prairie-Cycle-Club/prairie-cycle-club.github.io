@@ -2,5 +2,12 @@
   "name": "Prairie Cycle Club website",
   "image": "mcr.microsoft.com/devcontainers/ruby:3.4-bookworm@sha256:3ca4423a30082d61e5021b8b3cc16c1351074a6430310d398c98583425a510ff",
   "remoteUser": "vscode",
-  "runArgs": ["--publish", "127.0.0.1:4000:4000"]
+  "runArgs": ["--publish", "127.0.0.1:4000:4000"],
+  "forwardPorts": [4000],
+  "portsAttributes": {
+    "4000": {
+      "label": "Website preview",
+      "onAutoForward": "openPreview"
+    }
+  }
 }

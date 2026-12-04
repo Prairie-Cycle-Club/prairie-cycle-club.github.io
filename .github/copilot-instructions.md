@@ -4,6 +4,6 @@ For website content edits, read and follow [AGENTS.md](../AGENTS.md) and the [co
 
 After editing in Codespaces, run the dependency setup as needed and run the site validation using the `bundle` commands in the [README](../README.md#local-development). Run them directly from the repository root because Codespaces already runs inside the development container.
 
-Start the Jekyll preview in a separate terminal on port 4000, using the README’s serve command, or reuse the running preview. Give the webmaster the page path to open from port 4000 in the **Ports** panel. Summarize the visible changes, report the validation result, and say what still needs attention if a check or the preview fails.
+Start the Jekyll preview in a separate terminal on port 4000, using the README’s serve command, or reuse the running preview. Keep the forwarded port private. Give the webmaster a clickable Markdown link to each edited page, using its rendered path after `https://${CODESPACE_NAME}-4000.${GITHUB_CODESPACES_PORT_FORWARDING_DOMAIN}`. If you cannot determine the preview URL, tell the webmaster to open **Website preview** in the **Ports** panel and give the page path. Summarize the visible changes, report the validation result, and say what still needs attention if a check or the preview fails.
 
 Leave the edits for the webmaster to review. Commit, push, or publish only when the user explicitly requests that action and the repository’s authorization requirements are met.
