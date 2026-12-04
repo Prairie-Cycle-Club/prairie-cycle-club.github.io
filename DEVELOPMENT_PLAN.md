@@ -68,9 +68,9 @@ The president will make the case for PCC to adopt Zeffy.
 
 **Status:** In progress. GitHub Actions validated and published the site, and the main navigation destinations and representative assets were checked at the hosted URL. The Codespaces rehearsal and webmaster and board walkthrough are pending.
 
-The intended webmaster workflow is AI-assisted editing in the browser using GitHub Codespaces with GitHub Copilot. The webmaster describes the change in plain language. Copilot edits the content and runs the checks. The webmaster reviews the rendered preview and saves the approved edit to GitHub. Routine content edits can go to `main`. Publishing remains a separate manual action with the president’s authorization.
+The intended webmaster workflow is AI-assisted editing in the browser using GitHub Codespaces with GitHub Copilot. The webmaster opens the workspace from the quickstart link and describes the change in plain language. Copilot edits the content and runs the checks. The webmaster reviews the rendered preview, then asks Copilot to save the approved edit to GitHub. Routine content edits can go to `main`. Publishing remains a separate manual action with the president’s authorization.
 
-Rehearse the [webmaster quickstart](WEBMASTER_QUICKSTART.md) with a real content edit. Verify that Copilot uses the repository instructions from a plain-language request, then check the preview, validation, and saving to GitHub. Check the Codespaces and Copilot usage allowances separately.
+Rehearse the [webmaster quickstart](WEBMASTER_QUICKSTART.md) with a real content edit. Verify that Copilot uses the repository instructions from a plain-language request, guides the webmaster through preview and saving, and provides the publishing link after checking GitHub validation. Check the Codespaces and Copilot usage allowances separately.
 
 Present the proposal and walk the webmaster and board through this editing workflow. Invite feedback at the president’s discretion.
 
