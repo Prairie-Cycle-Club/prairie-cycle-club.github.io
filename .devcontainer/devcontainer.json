@@ -11,5 +11,10 @@
     }
   },
   "postCreateCommand": "if [ \"$CODESPACES\" = true ]; then bundle config set --local path vendor/bundle && BUNDLE_FROZEN=true bundle install; fi",
-  "waitFor": "postCreateCommand"
+  "waitFor": "postCreateCommand",
+  "customizations": {
+    "codespaces": {
+      "openFiles": ["WEBMASTER_QUICKSTART.md"]
+    }
+  }
 }
