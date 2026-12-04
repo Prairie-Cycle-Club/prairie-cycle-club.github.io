@@ -1,12 +1,12 @@
-# Prairie Cycle Club website demonstration
+# Prairie Cycle Club website
 
-Prairie Cycle Club (PCC) is a volunteer-run Illinois not-for-profit recreational cycling club. The PCC president is developing this demonstration to introduce the webmaster and Board of Directors to a GitHub-hosted website that volunteers can edit with AI assistance. The demonstration will explore lower recurring hosting costs, more consistent pages and copy, and simpler maintenance for volunteers.
+Prairie Cycle Club (PCC) is a volunteer-run Illinois not-for-profit recreational cycling club. The PCC president is developing this website to introduce the webmaster and Board of Directors to a GitHub-hosted website that volunteers can edit with AI assistance. The project explores lower recurring hosting costs, more consistent pages and copy, and simpler maintenance for volunteers.
 
 The production site remains at [prairiecycleclub.org](https://prairiecycleclub.org/).
 
 ## Project status
 
-The local Jekyll demonstration includes the revised membership information and mail-in form, the published 2026 weekly ride schedule and event archive, the January 2027 annual meeting, and the About and ride resource pages. Zeffy is the proposed membership and donation service, and the demonstration links to its forms. The president directs the work and decides when the proposal is ready to share.
+The local Jekyll site includes the revised membership information and mail-in form, the published 2026 weekly ride schedule and event archive, the January 2027 annual meeting, and the About and ride resource pages. Zeffy is the proposed membership and donation service, and the site links to its forms. The president directs the work and decides when the proposal is ready to share.
 
 ## Project documents
 
@@ -42,7 +42,7 @@ devcontainer exec --workspace-folder "$PWD" bundle exec ruby script/check_site.r
 
 The check builds the site at the root and at a representative repository path. It verifies local links, assets, fragment targets and basic page structure.
 
-The [GitHub Actions workflow](.github/workflows/pages.yml) is set up to validate pushes and pull requests. Its first run on GitHub is pending the first authorized push to the PCC repository. Publishing is a separate step. It requires GitHub Pages to be configured for GitHub Actions and an authorized manual run on `main` with **Publish the demonstration to GitHub Pages** selected. The [development plan](DEVELOPMENT_PLAN.md) tracks both checks and the separate Codespaces handoff.
+The [GitHub Actions workflow](.github/workflows/pages.yml) is set up to validate pushes and pull requests. Publishing is a separate step. It requires GitHub Pages to be configured for GitHub Actions and an authorized manual run on `main` with **Publish to GitHub Pages** selected. The [development plan](DEVELOPMENT_PLAN.md) tracks both checks and the separate Codespaces handoff.
 
 ## Editing the foundation
 

@@ -55,7 +55,7 @@ def check_site(destination, baseurl)
   puts "Checked #{pages.size} pages at #{baseurl}/"
 end
 
-["", "/pcc-demo"].each do |baseurl|
+["", "/website"].each do |baseurl|
   Dir.mktmpdir("pcc-jekyll") do |destination|
     system("bundle", "exec", "jekyll", "build", "--baseurl", baseurl,
            "--destination", destination, "--strict_front_matter", exception: true)

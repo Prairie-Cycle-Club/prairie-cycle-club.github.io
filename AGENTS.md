@@ -6,7 +6,7 @@ Develop a modern, consistent, low-cost website for
 Prairie Cycle Club (PCC), a volunteer-run Illinois
 not-for-profit recreational cycling club.
 
-The PCC president is developing this demonstration to
+The PCC president is developing this website to
 introduce GitHub Pages hosting and AI-assisted editing
 to the PCC webmaster and Board of Directors. The
 president directs the work and decides when the proposal
@@ -99,7 +99,7 @@ An external membership service should support:
 - Membership records and spreadsheet integration.
 - Convenient annual membership renewals.
 
-Zeffy is the selected service for the demonstration
+Zeffy is the selected service for the hosted preview
 and the proposed service for the club website.
 
 Do not implement custom payment processing or store
@@ -116,7 +116,7 @@ private membership information in this repository.
 
 ## Governance and ownership
 
-- The PCC president directs the demonstration.
+- The PCC president directs the project.
 - Use organization-controlled GitHub resources for any
   future production website.
 - Document procedures for transferring responsibilities.

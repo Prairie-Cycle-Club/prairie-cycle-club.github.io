@@ -1,6 +1,6 @@
 # Phase 2 · Sitemap and navigation
 
-This is the agreed structure for the PCC demonstration. It follows the priorities established in the [website audit](WEBSITE_AUDIT.md).
+This is the agreed structure for the PCC website. It follows the priorities established in the [website audit](WEBSITE_AUDIT.md).
 
 ## Page hierarchy
 

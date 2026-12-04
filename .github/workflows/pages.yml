@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
     inputs:
       publish:
-        description: Publish the demonstration to GitHub Pages
+        description: Publish to GitHub Pages
         type: boolean
         default: false
 

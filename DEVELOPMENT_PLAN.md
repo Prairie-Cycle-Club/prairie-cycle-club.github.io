@@ -1,6 +1,6 @@
 # Development plan
 
-The PCC president is preparing this proposal for the webmaster and Board of Directors. The phases organize the president’s work. The president decides when to advance, what to demonstrate and when to share it. Review of the documentation and plan by the president precedes implementation.
+The PCC president is preparing this proposal for the webmaster and Board of Directors. The phases organize the president’s work. The president decides when to advance, what to show and when to share it. Review of the documentation and plan by the president precedes implementation.
 
 ## Phase 0 · Project initialization
 
@@ -46,35 +46,35 @@ Use [MDN’s guide to semantic HTML](https://developer.mozilla.org/en-US/docs/Le
 
 ## Phase 4 · Content migration
 
-**Status:** Content migration complete locally. The demonstration includes the published 2026 weekly ride schedule and event archive, the January 2027 annual meeting, the About and ride resource pages, and the revised membership information and mail-in form.
+**Status:** Content migration complete locally. The site includes the published 2026 weekly ride schedule and event archive, the January 2027 annual meeting, the About and ride resource pages, and the revised membership information and mail-in form.
 
-Populate the demonstration using the proposed site organization. Apply the copywriting instructions to new and revised pages, migrate authorized photographs and organize official documents. Preserve the approved wording of official documents and policies.
+Populate the site using the proposed site organization. Apply the copywriting instructions to new and revised pages, migrate authorized photographs and organize official documents. Preserve the approved wording of official documents and policies.
 
 At the first authorized push to the PCC repository, verify that GitHub Actions starts the devcontainer, installs the locked dependencies and passes the site checks. Resolve any runner differences before relying on those checks for content changes.
 
-**Deliverable:** Complete demonstration website.
+**Deliverable:** Complete website for review.
 
 ## Phase 5 · Membership integration
 
 **Status:** Complete. The president selected Zeffy for the proposal. The website links to the Zeffy membership and donation forms, which the president refined to match the draft site.
 
-A test membership went through successfully. The membership form records waiver acceptance through a checkbox, and the president found the exports adequate. The Treasurer has account access and gave positive initial feedback. The demo privacy policy describes online payments in provider-neutral terms.
+A test membership went through successfully. The membership form records waiver acceptance through a checkbox, and the president found the exports adequate. The Treasurer has account access and gave positive initial feedback. The website privacy policy describes online payments in provider-neutral terms.
 
 The president will make the case for PCC to adopt Zeffy.
 
-**Deliverable:** Zeffy membership and donation forms linked from the demonstration, with initial test findings recorded for the proposal.
+**Deliverable:** Zeffy membership and donation forms linked from the site, with initial test findings recorded for the proposal.
 
-## Phase 6 · Demonstration to the webmaster and board
+## Phase 6 · Webmaster and board review
 
-**Status:** In progress. The demonstration has passed local validation. GitHub Actions validation in the PCC repository, a hosted preview, and the webmaster walkthrough are pending.
+**Status:** In progress. The site has passed local validation. GitHub Actions validation in the PCC repository, a hosted preview, and the webmaster walkthrough are pending.
 
-Before sharing a hosted demonstration, configure GitHub Pages in the PCC repository, run the manual publish step with the president’s authorization, and verify navigation and assets at the actual demonstration URL.
+Before sharing the hosted preview, configure GitHub Pages in the PCC repository, run the manual publish step with the president’s authorization, and verify navigation and assets at the hosted URL.
 
 Treat GitHub Codespaces as a separate webmaster handoff task. Learn the browser workflow and test editing, previewing, committing and pushing on a branch within the available personal free allowance before recommending it for ongoing edits.
 
-Present the proposal and demonstrate how a volunteer can edit a page or shared data, preview the change and run validation with Claude Code or Codex. Invite feedback at the president’s discretion.
+Present the proposal and show how a volunteer can edit a page or shared data, preview the change and run validation with Claude Code or Codex. Invite feedback at the president’s discretion.
 
-**Deliverable:** Proposal and maintenance demonstration.
+**Deliverable:** Proposal and maintenance walkthrough.
 
 ## Phase 7 · Website business case and production migration
 
@@ -88,5 +88,5 @@ If PCC separately decides to adopt the proposal and the board authorizes product
 
 | Risk or decision | Resolve by |
 | --- | --- |
-| The workflow has been checked locally. The PCC repository still needs an Actions validation run and a separate authorized Pages deployment check. | Validate on the first authorized push. Verify Pages before sharing the hosted demonstration. |
+| The workflow has been checked locally. The PCC repository still needs an Actions validation run and a separate authorized Pages deployment check. | Validate on the first authorized push. Verify Pages before sharing the hosted site. |
 | A domain or hosting cutover could disrupt URLs or dependent services. Confirm renewal timing, service dependencies and rollback steps. | Before the production cutover in Phase 7. |

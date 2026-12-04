@@ -1,6 +1,6 @@
 # Requirements
 
-These requirements describe what the PCC president wants the demonstration to illustrate. The president decides what to include and when it is ready to share.
+These requirements describe what the PCC president wants the website to support. The president decides what to include and when it is ready to share.
 
 ## Objectives
 
@@ -21,7 +21,7 @@ These requirements describe what the PCC president wants the demonstration to il
 
 ## Membership service
 
-Registration, waiver acceptance and payment processing take place independently of the public website. The demonstration uses Zeffy. The president will make the case for PCC to adopt it and may seek input from the Treasurer or Membership Director.
+Registration, waiver acceptance and payment processing take place independently of the public website. The site uses Zeffy. The president will make the case for PCC to adopt it and may seek input from the Treasurer or Membership Director.
 
 The selected service should support online payments and bank deposits, downloadable financial transaction records, waiver acceptance, multiple membership categories, individual and household memberships, optional donations, membership records and spreadsheet integration, and annual renewals.
 
@@ -31,7 +31,7 @@ The selected service should support online payments and bank deposits, downloada
 * Generate semantic HTML with elements that reflect the purpose of the content. Keep CSS readable and maintainable in shared stylesheets.
 * Follow established web development practices and document the HTML and CSS conventions or style guide chosen for the Jekyll site.
 * Prefer native GitHub Pages features, shared layouts and shared stylesheets. In general, avoid Jekyll include files. Minimize JavaScript and external dependencies. The public site requires no server-side application or database.
-* Support a GitHub Pages repository URL for the demonstration and an eventual custom domain. Verify assets and internal links under the repository path and at the domain root before production migration.
+* Support a GitHub Pages repository URL for the hosted preview and an eventual custom domain. Verify assets and internal links under the repository path and at the domain root before production migration.
 * Treat repository contents as public. Keep credentials, banking details and private membership records outside the repository. Use the external service for sensitive information and payments. Obtain approval before adding analytics or tracking.
-* For a future production website, use PCC-controlled GitHub resources and document access transfer and routine maintenance. Document how to reproduce the demonstration preview and validation from a fresh checkout.
-* Keep the production site and domain configuration outside demonstration work. Production migration requires board approval and explicit authorization.
+* For a future production website, use PCC-controlled GitHub resources and document access transfer and routine maintenance. Document how to reproduce the local preview and validation from a fresh checkout.
+* Keep the production site and domain configuration outside the scope of the hosted preview. Production migration requires board approval and explicit authorization.
